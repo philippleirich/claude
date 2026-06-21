@@ -21,6 +21,16 @@ MemberArea.io ist eine **All-in-One-Plattform für Coaches und Creator**, die Co
 
 **Positionierung:** Creator-First / SMB — ideal für Solopreneure, Coaches, Kurs-Creator mit aktiver Community.
 
+**Preismodell (jährlich abgerechnet, Stand Juni 2026):**
+
+| Plan | Preis/Monat | Preis/Jahr | Mitglieder | Kurse | Foren | Hubs | Besonderheiten |
+|---|---|---|---|---|---|---|---|
+| **Kostenlos** | €0 | €0 | 25 | 1 | 1 | 1 | 10 Veranstaltungen, Drag & Drop Builder, Basis-Analysen |
+| **Professionell** | €89 | €1.068 | 2.500 | 10 | 10 | 10 | + Zahlungen, Branding, 1 Domain, Zapier/Make |
+| **Business** | €199 | €2.388 | 10.000 | 50 | 50 | Unbegrenzt | + Affiliate, 3 Domains, API, Automatisierungen |
+
+> Der kostenlose Plan dient als Einstieg (PLG-Ansatz: Product-Led Growth). Die Hemmschwelle ist bewusst niedrig gehalten — kein Setup-Fee, keine Kreditkarte nötig.
+
 ---
 
 ### LearningSuite.io
@@ -53,7 +63,7 @@ LearningSuite.io positioniert sich als **erste Premium-E-Learning-Software** und
 | **CRM & Automations** | ✅ Integriert | ⚠️ Begrenzt |
 | **White-Label / Branding** | ✅ Vollständig | ✅ Vollständig |
 | **DSGVO** | ⚠️ US-Plattform, prüfen | ✅ Explizit DSGVO-konform (EU) |
-| **Preistransparenz** | ❌ Nicht öffentlich | ❌ Nur auf Anfrage |
+| **Preistransparenz** | ✅ Öffentlich (€0 / €89 / €199 mtl.) | ❌ Nur auf Anfrage |
 | **Einstiegshürde** | 🟢 Niedrig (kein Setup-Fee, kein Tech-KnowHow) | 🔴 Hoch (Demo-Call, individuelle Beratung) |
 | **Skalierbarkeit** | Gut für Creator bis ~5-stellige Mitglieder | Sehr gut für größere Organisationen |
 | **Integrationen** | Stripe, eigene Tools | Breite Enterprise-Integrationen |
@@ -116,104 +126,124 @@ BOFU (Decision)
 
 ## 5. Kalkulation: Leadpreise, Conversion Rates & Umsatzpotenzial
 
-### 5.1 Benchmark-Daten (B2B SaaS, 2025/2026)
+### 5.1 Basis-Kennzahlen MemberArea.io (echte Preise)
 
-| Kanal | Ø Cost per Lead (CPL) | Ø Conversion Lead → Kunde |
-|---|---|---|
-| SEO / Organisch | 30–50 € | 3–7 % |
-| E-Mail Marketing | 45–65 € | 4–8 % |
-| Webinare / Events | 65–100 € | 5–12 % |
-| Google Ads (PPC) | 100–200 € | 3–6 % |
-| Meta Ads (Facebook/IG) | 25–80 € | 1–4 % |
-| LinkedIn Ads | 90–180 € | 6–12 % (höhere Qualität) |
-| **Blended (Mix)** | **60–120 €** | **3–7 %** |
+| Plan | Monatspreis | Jahrespreis (ACV) | Zielkunde |
+|---|---|---|---|
+| Kostenlos | €0 | €0 | Einsteiger / Lead-Magnet |
+| Professionell | €89 | **€1.068** | Coaches, kleine Creator |
+| Business | €199 | **€2.388** | Wachsende Membership-Business |
 
-### 5.2 Szenario-Kalkulation
+**Blended ARPU** (Annahme: 65 % Professionell, 35 % Business):
+> 0,65 × €89 + 0,35 × €199 = €57,85 + €69,65 = **€127,50/Monat = €1.530/Jahr**
 
-Annahmen für ein realistisches Marketing-Szenario:
-
-- **Produkt:** SaaS-Plattform (ähnlich MemberArea.io / LearningSuite.io)
-- **Ø Jahresumsatz pro Kunde (ACV):** 800 € (Basis), 1.800 € (Mitte), 3.600 € (Premium)
-- **Churn-Rate:** 10–20 % p.a. (SaaS-Benchmark)
-- **LTV = ACV / Churn-Rate**
+**Churn-Rate Annahme:** 15 % p.a. (typisch für Creator-SaaS)
+**LTV (Lifetime Value):** €1.530 / 0,15 = **€10.200 pro Kunde**
 
 ---
 
-#### Szenario A — Kleines Budget / Einsteiger
+### 5.2 Benchmark-Daten (B2B/B2C SaaS, Creator-Markt 2025/2026)
+
+MemberArea.io spricht sowohl Coaches (B2C) als auch kleine Unternehmen (B2B) an — die CPL-Werte liegen daher unter dem reinen Enterprise-Benchmark.
+
+| Kanal | Ø Kosten pro Free-Signup | Ø Kosten pro Paid-Kunde (eff. CAC) | Conv. Free → Paid |
+|---|---|---|---|
+| SEO / Organisch | 15–30 € | 300–600 € | 5–8 % |
+| YouTube Content | 10–25 € | 200–500 € | 5–10 % |
+| Meta Ads (Coaches) | 20–50 € | 500–1.250 € | 4–8 % |
+| Google Ads (PPC) | 40–80 € | 800–2.000 € | 4–6 % |
+| Affiliate/Referral | 0 € (Provision) | ~10–20 % vom ACV | entfällt |
+| **Blended (Mix)** | **25–45 €** | **500–1.000 €** | **5–8 %** |
+
+> **Kernprinzip Freemium-Modell:** Der kostenlose Plan senkt den Cost-per-Lead drastisch, weil die Hemmschwelle minimal ist. Entscheidend ist die **Free → Paid Conversion Rate**, nicht der Lead-Preis allein.
+
+---
+
+### 5.3 Szenario-Kalkulation (MemberArea.io — echte Preise)
+
+#### Szenario A — Einsteiger / Freelancer-Marketing (Budget: 2.000 €/Monat)
 
 | Parameter | Wert |
 |---|---|
 | Monatliches Werbebudget | 2.000 € |
-| Ø CPL (blended) | 80 € |
-| Leads pro Monat | **25 Leads** |
-| Conversion Rate Lead → Kunde | 5 % |
-| Neukunden pro Monat | **1–2 Kunden** |
-| Ø Jahresvertrag (ACV) | 800 € |
-| Monatlicher Neuumsatz | **800–1.600 €** |
-| Jahres-Neukunden-Umsatz (kumuliert 12 Monate) | **~12.000 – 14.400 €** |
-| CAC (Customer Acquisition Cost) | 1.600 € |
-| LTV (bei 15 % Churn) | 5.333 € |
-| **LTV:CAC-Ratio** | **~3,3 : 1 ✅** |
+| Kanal-Mix | 50 % Meta Ads, 50 % SEO/Content |
+| Ø Kosten pro Free-Signup | 35 € |
+| Free-Signups pro Monat | **57 Nutzer** |
+| Conversion Free → Professionell (7 %) | **4 zahlende Kunden** |
+| Conversion Free → Business (2 %) | **1 zahlender Kunde** |
+| Monatlicher Neuumsatz | 4 × €89 + 1 × €199 = **€555/Monat** |
+| Jahres-Neukundenumsatz (ACV) | 4 × €1.068 + 1 × €2.388 = **€6.660** |
+| Kumulierter Umsatz nach 12 Monaten | **~€66.000** (inkl. Bestandskunden) |
+| Effektiver CAC | €2.000 / 5 Kunden = **€400** |
+| LTV (blended, 15 % Churn) | **€10.200** |
+| **LTV:CAC-Ratio** | **~25 : 1 ✅✅✅** |
 
 ---
 
-#### Szenario B — Mittleres Budget / Wachstumsphase
+#### Szenario B — Wachstumsphase (Budget: 6.000 €/Monat)
 
 | Parameter | Wert |
 |---|---|
-| Monatliches Werbebudget | 8.000 € |
-| Ø CPL (blended) | 70 € |
-| Leads pro Monat | **114 Leads** |
-| Conversion Rate Lead → Kunde | 6 % |
-| Neukunden pro Monat | **~7 Kunden** |
-| Ø Jahresvertrag (ACV) | 1.800 € |
-| Monatlicher Neuumsatz | **12.600 €** |
-| Jahres-Neukunden-Umsatz (kumuliert 12 Monate) | **~113.000 – 130.000 €** |
-| CAC | 1.143 € |
-| LTV (bei 12 % Churn) | 15.000 € |
-| **LTV:CAC-Ratio** | **~13 : 1 ✅✅** |
+| Monatliches Werbebudget | 6.000 € |
+| Kanal-Mix | Meta Ads + YouTube Ads + SEO |
+| Ø Kosten pro Free-Signup | 30 € |
+| Free-Signups pro Monat | **200 Nutzer** |
+| Conversion Free → Professionell (7 %) | **14 Kunden** |
+| Conversion Free → Business (3 %) | **6 Kunden** |
+| Monatlicher Neuumsatz | 14 × €89 + 6 × €199 = **€2.440/Monat** |
+| Jahres-Neukundenumsatz (ACV) | 14 × €1.068 + 6 × €2.388 = **€29.280** |
+| Kumulierter Umsatz nach 12 Monaten | **~€250.000** (inkl. Bestandskunden) |
+| Effektiver CAC | €6.000 / 20 Kunden = **€300** |
+| LTV (blended, 15 % Churn) | **€10.200** |
+| **LTV:CAC-Ratio** | **~34 : 1 ✅✅✅** |
 
 ---
 
-#### Szenario C — Großes Budget / Skalierungsphase (Enterprise-Fokus)
+#### Szenario C — Skalierung mit Affiliate + Paid (Budget: 15.000 €/Monat)
 
 | Parameter | Wert |
 |---|---|
-| Monatliches Werbebudget | 25.000 € |
-| Ø CPL (blended LinkedIn/Events) | 140 € |
-| Leads pro Monat | **178 Leads** |
-| Conversion Rate Lead → Kunde | 8 % |
-| Neukunden pro Monat | **~14 Kunden** |
-| Ø Jahresvertrag (ACV) | 3.600 € |
-| Monatlicher Neuumsatz | **50.400 €** |
-| Jahres-Neukunden-Umsatz (kumuliert 12 Monate) | **~400.000 – 480.000 €** |
-| CAC | 1.750 € |
-| LTV (bei 10 % Churn) | 36.000 € |
-| **LTV:CAC-Ratio** | **~20 : 1 ✅✅✅** |
+| Monatliches Werbebudget | 15.000 € |
+| Kanal-Mix | Meta + YouTube + SEO + Affiliate (20 % Provision) |
+| Ø Kosten pro Free-Signup | 25 € |
+| Free-Signups pro Monat | **600 Nutzer** |
+| Conversion Free → Professionell (8 %) | **48 Kunden** |
+| Conversion Free → Business (3 %) | **18 Kunden** |
+| Monatlicher Neuumsatz | 48 × €89 + 18 × €199 = **€7.854/Monat** |
+| Jahres-Neukundenumsatz (ACV) | 48 × €1.068 + 18 × €2.388 = **€94.080** |
+| Kumulierter Umsatz nach 12 Monaten | **~€650.000** (inkl. Bestandskunden) |
+| Effektiver CAC | €15.000 / 66 Kunden = **€227** |
+| LTV (blended, 15 % Churn) | **€10.200** |
+| **LTV:CAC-Ratio** | **~45 : 1 ✅✅✅** |
 
 ---
 
-### 5.3 Break-Even-Analyse
+### 5.4 Break-Even-Analyse
 
-| Szenario | Monatl. Budget | Break-Even-Monat | Kumulierter Umsatz bei Break-Even |
-|---|---|---|---|
-| A (Einsteiger) | 2.000 € | ~Monat 18–24 | ~18.000 € |
-| B (Wachstum) | 8.000 € | ~Monat 8–12 | ~70.000 € |
-| C (Skalierung) | 25.000 € | ~Monat 4–6 | ~150.000 € |
+| Szenario | Budget/Monat | Neukunden/Monat | Ø MRR/Neukunde | Break-Even-Monat |
+|---|---|---|---|---|
+| A — Einsteiger | 2.000 € | 5 | €111 | **~Monat 4** |
+| B — Wachstum | 6.000 € | 20 | €122 | **~Monat 3** |
+| C — Skalierung | 15.000 € | 66 | €119 | **~Monat 2** |
 
-> **Hinweis:** Break-Even tritt früher ein, wenn bestehende Kunden churnen weniger, Upsells realisiert werden oder Empfehlungsmarketing (Referral) greift.
+> Break-Even deutlich früher als im ersten Entwurf, weil der echte CAC (€227–€400) sehr niedrig im Verhältnis zum LTV (€10.200) ist. Der freemium-Ansatz macht MemberArea.io sehr kapitaleffizient.
 
 ---
 
-### 5.4 Umsatzpotenzial-Modell (3-Jahres-Sicht, Szenario B)
+### 5.5 Umsatzpotenzial-Modell (3-Jahres-Sicht, Szenario B)
 
-| Jahr | Aktive Kunden | ARR (Annual Recurring Revenue) |
-|---|---|---|
-| Jahr 1 | 84 | 151.200 € |
-| Jahr 2 | 156 (84 - 13 Churn + 84 Neu) | 280.800 € |
-| Jahr 3 | 216 | 388.800 € |
+Annahme: 20 Neukunden/Monat, 15 % Churn p.a. (= ~1,25 % pro Monat), Bestandskunden wachsen linear.
 
-Bei konsequenter Umsetzung und 6 % monatlicher Wachstumsrate im Kundenstamm ist ein ARR von **350.000–500.000 € in 3 Jahren** realistisch.
+| Monat | Neukunden (kum.) | Aktive Kunden | MRR | ARR (hochgerechnet) |
+|---|---|---|---|---|
+| Monat 6 | 120 | ~105 | ~€12.700 | ~€152.000 |
+| Monat 12 | 240 | ~198 | ~€23.900 | ~€287.000 |
+| Monat 24 | 480 | ~352 | ~€42.500 | ~€510.000 |
+| Monat 36 | 720 | ~468 | ~€56.500 | ~€678.000 |
+
+**ARR-Ziel nach 3 Jahren (Szenario B): ~€650.000–700.000**
+
+Bei Skalierung auf Szenario C ab Monat 13 ist ein **ARR von >€1 Mio. in 3 Jahren** realistisch.
 
 ---
 
@@ -244,9 +274,13 @@ Bei konsequenter Umsetzung und 6 % monatlicher Wachstumsrate im Kundenstamm ist 
 | **Stärkstes USP** | Alles in einem (Community + Kurse + Payments) | Premium-Lerndesign + DSGVO + Corporate |
 | **Idealer Erstkunde** | Coach mit 100–5.000 Followern | Unternehmen mit 20–500 Mitarbeitenden |
 | **Bestes Marketing** | YouTube + Meta Ads + Affiliate | LinkedIn + Webinare + Outbound |
-| **Realistischer CPL** | 40–80 € | 100–180 € |
-| **Realist. Conversion** | 4–7 % | 6–10 % (wegen persönl. Beratung) |
-| **Break-Even bei** | ~12–18 Monaten | ~6–10 Monaten (höherer ACV) |
+| **Preise** | €0 / €89 / €199 pro Monat | Auf Anfrage |
+| **Blended ACV** | €1.530/Jahr | Geschätzt €3.000–8.000/Jahr |
+| **Realist. CPL (Free-Signup)** | 25–45 € | 100–180 € |
+| **Eff. CAC (bezahlter Kunde)** | 227–400 € | 800–2.000 € |
+| **LTV (15 % Churn)** | ~€10.200 | ~€20.000–50.000 |
+| **LTV:CAC-Ratio** | ~25–45 : 1 ✅✅✅ | ~10–25 : 1 ✅✅ |
+| **Break-Even bei** | Monat 2–4 | Monat 6–10 |
 
 **Empfehlung:** Wer im Creator/Coach-Markt unterwegs ist, setzt auf **Self-Serve-Funnel mit niedrigem Einstiegspreis und starkem Content-Marketing**. Wer im B2B/Enterprise-Markt agiert, setzt auf **hochwertige Demand-Generation (LinkedIn, Webinare) mit Sales-geführtem Abschluss** — höhere CPL werden durch größere Vertragsvolumen mehr als kompensiert.
 
